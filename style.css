@@ -1,0 +1,98 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@300..800&family=Rubik:wght@300..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Open Sans', sans-serif;
+}
+
+body {
+    text-align: center;
+    background: linear-gradient(to bottom, #2e81d9, #fff);
+    min-height: 100vh;
+}
+
+main {
+    position: relative; /* Essencial para alinhar os elementos absolutos na Pokédex */
+    display: inline-block;
+    margin-top: 2%;
+    padding: 15px;
+}
+
+.pokedex {
+    width: 100%;
+    max-width: 425px; /* Adicionado 'px' */
+}
+
+.pokemon_image {
+    position: absolute;
+    top: 35%;
+    left: 50%;
+    transform: translate(-63%, -20%);
+    height: 18%;
+}
+
+.pokemon_data {
+    position: absolute;
+    font-weight: 700;
+    color: #aaa;
+    top: 54.5%;
+    left: 28%;
+    font-size: clamp(8px, 5vw, 18px); /* Reduzido de 25px para 18px */
+    white-space: nowrap;               /* Evita que o texto quebre a linha */
+}
+
+
+.pokemon_name {
+    color: #3a444d;
+    text-transform: capitalize;
+}
+
+.form {
+    position: absolute;
+    width: 65%;
+    top: 63%;
+    left: 15.5%;
+}
+
+.input_search {
+    width: 100%;
+    padding: 4%;
+    outline: none;
+    border: 2px solid #333;
+    border-radius: 5px;
+    font-weight: 600;
+    color: #3a444d;
+    font-size: clamp(8px, 5vw, 1rem);
+    box-shadow: -2px 2px 0 #888, -5px 6px #333;
+}
+
+.buttons {
+    position: absolute;
+    bottom: 10%;
+    left: 48%;
+    width: 65%;
+    transform: translate(-50%, 0);
+    display: flex;
+    gap: 15px;
+}
+
+.button {
+    width: 50%;
+    padding: 4%;
+    border: 2px solid #000;
+    border-radius: 5px;
+    font-size: clamp(8px, 5vw, 1rem);
+    font-weight: 600;
+    color: white;
+    background-color: #444;
+    box-shadow: -1px 2px 0 #222, -3px 5px 0 #333;
+    cursor: pointer;
+}
+
+.button:active {
+    box-shadow: inset -3px 3px 0 #0e0f10;
+    font-size: 0.9rem;
+}
+
