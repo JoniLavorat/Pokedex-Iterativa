@@ -1,39 +1,48 @@
-# Pokedex-Iterativa
-# 🔴 Pokédex JS
+# Pokédex Iterativa
 
-Aplicação web interativa que simula uma Pokédex clássica, consumindo dados em tempo real da [PokéAPI](https://pokeapi.co/).
+Aplicação web interativa que simula uma Pokédex, consumindo dados da [PokéAPI](https://pokeapi.co/).
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![PokéAPI](https://img.shields.io/badge/PokéAPI-v2-EF5350?style=for-the-badge&logo=pokemon&logoColor=white)
-
----
-
-## 💻 Sobre o Projeto
-
-O projeto renderiza a Pokédex sobre uma imagem base utilizando posicionamento absoluto no CSS. Ele realiza requisições assíncronas à PokéAPI para buscar dados e sprites animados dos Pokémon da 5ª Geração (Black & White).
-
-### ⚙️ Funcionalidades
-
-- **Busca por Nome ou Número:** Digite o nome (ex: `pikachu`) ou o ID (ex: `25`) no campo de busca.
-- **Navegação com Botões:** Botões `Prev <` e `Next >` para alternar sequencialmente entre os Pokémon.
-- **Sprites Animados:** Exibição dos sprites em GIF animados diretamente na tela da Pokédex.
-- **Estados de Interface:** 
-  - Exibe `Loading...` enquanto os dados são carregados.
-  - Esconde a imagem e avisa caso o Pokémon não seja encontrado.
-  - Limpa automaticamente o campo de texto após a busca.
-
----
-
-## 📂 Estrutura do Projeto
+## Estrutura por tecnologia
 
 ```text
 .
-├── index.html          # Estrutura principal com a imagem base e os seletores
-├── pokedex.png         # Imagem base do dispositivo Pokédex
-├── favicon-16x16.png   # Ícone da aba do navegador
+├── html/
+│   └── index.html
 ├── css/
-│   └── style.css       # Estilização, fontes e posicionamento relativo/absoluto
-└── js/
-    └── script.js       # Consumo da PokéAPI, manipulação da DOM e eventos
+│   └── style.css
+├── javascript/
+│   └── script.js
+└── README.md
+```
+
+## Funcionalidades
+
+- busca de Pokémon por nome ou número;
+- navegação sequencial com botões anterior e próximo;
+- exibição do nome, número e sprite animado;
+- mensagem de carregamento e aviso quando um Pokémon não é encontrado.
+
+## Tecnologias
+
+- **HTML5:** estrutura da interface;
+- **CSS3:** layout e posicionamento dos elementos;
+- **JavaScript:** eventos, manipulação do DOM e consumo da PokéAPI;
+- **PokéAPI:** dados e sprites dos Pokémon.
+
+## Executar
+
+Abra `html/index.html` em um navegador. A aplicação consulta a PokéAPI pela internet, portanto precisa de conexão ativa.
+
+## Arquivo visual da moldura
+
+A página referencia `pokedex.png` na raiz do repositório. Esse arquivo de imagem não está presente na estrutura atual; adicione-o à raiz para que a moldura do aparelho seja exibida. A busca e a exibição dos dados usam os arquivos HTML, CSS e JavaScript nas pastas acima.
+
+## Código por tecnologia
+
+- `html/index.html` — marcação da página;
+- `css/style.css` — apresentação;
+- `javascript/script.js` — integração com a API e interação.
+
+## Autor
+
+**Walter Lavorat** — [@JoniLavorat](https://github.com/JoniLavorat)
